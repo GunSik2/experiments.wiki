@@ -5,6 +5,7 @@ Monitoring
 
 Operation Management
 - [Kubernetes Dashboard](https://github.com/kubernetes/dashboard/blob/master/docs/design/mockups/11-11-2015/16_card%20variations.png)
+- [Node evacuation](http://sttts.github.io/kubernetes/api/kubectl/2016/01/13/kubernetes-node-evacuation.html)
 
 Package Management
 - [Deployment Manager](https://github.com/kubernetes/deployment-manager)
