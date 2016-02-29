@@ -37,8 +37,9 @@ export PATH=<path>/kubernetes/platforms/linux/amd64:$PATH
 export PATH=<path>/kubernetes/cluster:$PATH
 ```
 
-- check credential info.
+- check cluster & credential info.
 ``` bash
+kubect cluster-info
 kubectl config view
 ```
 
