@@ -37,5 +37,10 @@ export PATH=<path>/kubernetes/platforms/linux/amd64:$PATH
 export PATH=<path>/kubernetes/cluster:$PATH
 ```
 
+- check credential info.
+``` bash
+kubectl config view
+```
+
 Reference
 - http://kubernetes.io/v1.1/docs/getting-started-guides/aws.html
