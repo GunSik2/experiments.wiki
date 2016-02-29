@@ -16,8 +16,15 @@ sudo apt-get -y install kernel-devel-$(uname -r)
 sudo apt-get -y install sysdig
 ```
 
+Run
+``` bash
+csysdig -k http://127.0.0.1:8080
+```
+
+
 Reference
 - Sysdig install : http://www.sysdig.org/install/
 - Sysdig wiki: https://github.com/draios/sysdig/wiki
 - Sysdig architecture : http://www.lugod.org/presentations/sysdig.pdf
 - Sysdig - strace & dtrace : https://sysdig.com/blog/sysdig-vs-dtrace-vs-strace-a-technical-discussion/
+- Sysdig Kubernetes : https://sysdig.com/blog/digging-into-kubernetes-with-sysdig/
