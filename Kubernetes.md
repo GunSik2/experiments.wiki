@@ -10,3 +10,6 @@ Operation Management
 Package Management
 - [Deployment Manager](https://github.com/kubernetes/deployment-manager)
 - [Helm Package Management](https://github.com/helm/helm)
+
+Kubernetes HA
+- https://clusterhq.com/2015/12/22/ha-demo-kubernetes-flocker/
