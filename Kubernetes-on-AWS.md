@@ -33,7 +33,8 @@ export INSTANCE_PREFIX=k8s           // kubernetes
 ```
 - set path
 ``` bash
-export PATH=<path>kubernetes/platforms/linux/amd64:$PATH
+export PATH=<path>/kubernetes/platforms/linux/amd64:$PATH
+export PATH=<path>/kubernetes/cluster:$PATH
 ```
 
 Reference
