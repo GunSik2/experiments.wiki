@@ -46,6 +46,10 @@ kubectl config view
 - ssh to k8s master
   - k8s key files exists in ~/.ssh/kube_aws_ras 
 
+- test
+``` bash
+kubectl get pods --namespace=kube-system
+```
 Reference
 - http://kubernetes.io/v1.1/docs/getting-started-guides/aws.html
 - http://www.tothenew.com/blog/setup-kubernetes-cluster-on-aws-ec2/
