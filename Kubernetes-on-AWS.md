@@ -16,6 +16,25 @@ Default output format [None]:
 ``` bash
 export KUBERNETES_PROVIDER=aws; curl -sS https://get.k8s.io | bash
 ```
+- start/stop k8s
+``` bash
+kubernetes/cluster/kube-up.sh
+kubernetes/cluster/kube-down.sh
+```
+
+- overriding options 
+``` bash
+export KUBE_AWS_ZONE=eu-west-1c      // us-west-2
+export NUM_MINIONS=2                 // 4
+export MINION_SIZE=m3.medium         // t2.micro
+export AWS_S3_REGION=eu-west-1       // us-west-2
+export AWS_S3_BUCKET=kubernetes-artifacts  // kubernetes-staging-<hashkey>
+export INSTANCE_PREFIX=k8s           // kubernetes
+```
+- set path
+``` bash
+export PATH=<path>kubernetes/platforms/linux/amd64:$PATH
+```
 
 Reference
 - http://kubernetes.io/v1.1/docs/getting-started-guides/aws.html
