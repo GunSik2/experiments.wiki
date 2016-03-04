@@ -12,4 +12,5 @@
 @SpringBootApplication
 '''
 - boot property path: spring.config.location
-- The default search path classpath:,classpath:/config,file:,file:config/ is always used, irrespective of the value of spring.config.location. This search path is 
+- The default search path classpath:,classpath:/config,file:,file:config/ is always used, irrespective of the value of spring.config.location. 
+- profile specific path: spring.profiles.active
