@@ -1,1 +1,12 @@
-[spring boot properties](https://docs.spring.io/spring-boot/docs/current/reference/html/common-application-properties.html)
+- [spring boot properties](https://docs.spring.io/spring-boot/docs/current/reference/html/common-application-properties.html)
+- boot main configuration
+'''
+@EnableAutoConfiguration
+@ComponentScan("com.opencredo.springboot")
+
+@Configuration 
+@EnableAutoConfiguration 
+@ComponentScan
+
+@SpringBootApplication
+'''
