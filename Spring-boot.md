@@ -11,3 +11,4 @@
 
 @SpringBootApplication
 '''
+- boot property path: spring.config.location
