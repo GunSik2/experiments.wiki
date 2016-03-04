@@ -1,4 +1,5 @@
 - [spring boot properties](https://docs.spring.io/spring-boot/docs/current/reference/html/common-application-properties.html)
+- [reference guide](http://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/)
 - boot main configuration
 '''
 @EnableAutoConfiguration
