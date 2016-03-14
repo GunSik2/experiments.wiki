@@ -13,3 +13,6 @@ Package Management
 
 Kubernetes HA
 - https://clusterhq.com/2015/12/22/ha-demo-kubernetes-flocker/
+
+Kubernetes Deployment
+- Openstack: http://kubernetes.io/docs/getting-started-guides/coreos/coreos_multinode_cluster/#openstack
