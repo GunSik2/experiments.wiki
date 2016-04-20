@@ -21,3 +21,14 @@ MySQL 실행
 - https://amanoblog.wordpress.com/2015/04/08/access-to-cloud-foundry-back-end-services-via-tunnel-over-http-alternative-to-vmc-tunnel/
 - https://github.com/cloudfoundry-incubator/consul-release/commit/abb5a90bd774a55ac28984c9fe9654598a57d058
 
+
+
+```
+ properties:
+    consul:
+      agent:
+ +      domain: cf.internal
+        servers:
+          lan:
+            - 10.244.4.4
+```
