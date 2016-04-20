@@ -15,3 +15,8 @@ cf env proxyapp
 
 MySQL 실행
 
+
+참조
+- https://github.com/cloudfoundry-incubator/cf-routing-release
+- https://amanoblog.wordpress.com/2015/04/08/access-to-cloud-foundry-back-end-services-via-tunnel-over-http-alternative-to-vmc-tunnel/
+
