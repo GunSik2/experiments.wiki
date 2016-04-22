@@ -1,0 +1,1 @@
+http://www.codetab.org/apache-maven-tutorial/maven-multi-module-project/
