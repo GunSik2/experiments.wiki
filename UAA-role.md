@@ -1,0 +1,1 @@
+- https://github.com/cloudfoundry/uaa/blob/master/docs/UAA-Security.md#user-tokens
