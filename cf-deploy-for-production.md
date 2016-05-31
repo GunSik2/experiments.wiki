@@ -8,4 +8,3 @@ Test
 
 Services
 - [aws rds-broker](https://github.com/cf-platform-eng/rds-broker) 
-- 
