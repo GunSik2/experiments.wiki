@@ -26,7 +26,7 @@ Note: no key given to validate token signature
 
 - grant_type: password
 ```
-$ uaac token owner get portal cgshome@gmail.com
+$ uaac token owner get portal cgs1
 $ uaac token decode
 
 Note: no key given to validate token signature
