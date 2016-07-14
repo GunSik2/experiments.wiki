@@ -35,3 +35,5 @@ docker run -v ~/ngrinder-agent:/opt/ngrinder-agent -d ngrinder/agent:3.4 control
 ## 참고문서
 - https://docs.docker.com/engine/installation/linux/ubuntulinux/
 - https://hub.docker.com/r/ngrinder/controller/
+- https://github.com/naver/ngrinder/wiki/Installation-Guide
+- https://github.com/naver/ngrinder/wiki/Quick-Start
