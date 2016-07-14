@@ -23,6 +23,9 @@ sudo docker run hello-world
 docker pull ngrinder/controller:3.4
 docker run -d -v ~/ngrinder-controller:/opt/ngrinder-controller -p 80:80 -p 16001:16001 -p 12000-12009:12000-12009 ngrinder/controller:3.4
 ```
+- 접속: http://<controller-ip>/ 
+- 접속 계정: admin/admin
+
 - Agent
 ```
 docker pull ngrinder/agent:3.4
